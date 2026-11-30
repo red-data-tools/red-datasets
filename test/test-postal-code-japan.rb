@@ -58,7 +58,7 @@ class PostalCodeJapanTest < Test::Unit::TestCase
                      old_postal_code: nil,
                      postal_code: "0600000",
                      prefecture_reading: "HOKKAIDO",
-                     city_reading: "SAPPORO SHI CHUO KU",
+                     city_reading: "SAPPORO SHI CHUUOU KU",
                      address_reading: "IKANIKEISAIGANAIBAAI",
                      prefecture: "北海道",
                      city: "札幌市　中央区",
